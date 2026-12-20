@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+build/
+debug/
+release/
+dist/
+*.log
+*.db
+*.apk
+*.zip
+*.exe
+*.dll
