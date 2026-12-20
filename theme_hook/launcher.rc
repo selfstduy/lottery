@@ -1,0 +1,5 @@
+#include <windows.h>
+
+// 应用图标: 与主程序 AA.exe 一致, 使用项目根目录的 LOGO.ico
+// (资源里 ID 最小的 ICON 会被资源管理器作为程序图标显示)
+1 ICON "..\\LOGO.ico"
